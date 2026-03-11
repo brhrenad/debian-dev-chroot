@@ -1,0 +1,12 @@
+---
+
+sysroot: "{{ playbook_dir }}/sysroot"
+
+
+debootstrap_root: "/"
+
+base_debian:
+ suite: trixie
+ arch: amd64
+  
+ 
